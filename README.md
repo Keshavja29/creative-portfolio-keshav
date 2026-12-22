@@ -1,3 +1,3 @@
 # Creative Portfolio Keshav
 
-Rajasthan-inspired, responsive single-page portfolio. Open `index.html` in a browser; no build step needed.
+Rajasthan-inspired, responsive three-page portfolio. Open `index.html` in a browser. Includes Tailwind, GSAP, interactive voxel fort, cursor snake, five projects and gem hunt.
