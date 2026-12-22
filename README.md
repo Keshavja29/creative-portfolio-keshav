@@ -1,2 +1,3 @@
-# creative-portfolio-keshav
-Interactive Rajasthan-inspired creative portfolio of Keshav Jadam
+# Creative Portfolio Keshav
+
+Rajasthan-inspired, responsive single-page portfolio. Open `index.html` in a browser; no build step needed.
